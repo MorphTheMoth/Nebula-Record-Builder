@@ -2729,7 +2729,7 @@
         {
           "id": 511326,
           "name": "Full Preparation",
-          "desc": "Aqua Aide (Support Skill) can slow targets. When there are 2 or more slowed targets around Shimiao, increases her &Param4& by <color=#ec6d21>&Param5&</color> for &Param6&s.",
+          "desc": "Aqua Aide (Support Skill) can slow targets. When there are more than 2 slowed targets around Shimiao, increases her &Param4& by <color=#ec6d21>&Param5&</color> for &Param6&s.",
           "params": [
             "Movement Speed",
             "-30%",
@@ -5632,6 +5632,420 @@
       ]
     }
   },
+  "121": {
+    "name": "Kaede",
+    "element": "Ignis",
+    "star": 5,
+    "source": [
+      "Limited",
+      "Premium",
+      "Recruit",
+      "Gacha",
+      "Banner",
+      "p2w"
+    ],
+    "potential": {
+      "mainCore": [
+        {
+          "id": 512101,
+          "name": "Crimson Cyclone",
+          "desc": "When the shield bash of Crimson Slam (Main Skill) deals DMG, it produces 1 splitting bullet that deals <color=#0abec5>&Param1&</color> of ATK as Ignis Skill DMG.\u000bThe bullet quickly splits into 2 Whirling Hexblades that attack the current target, dealing <color=#0abec5>&Param2&</color> of ATK as Ignis Skill DMG.",
+          "params": [
+            "88%/101%/114%/153%/166%/178%/202%/213%/224%/245%/263%/279%/295%",
+            "43%/49%/56%/75%/81%/87%/99%/104%/109%/120%/129%/136%/144%"
+          ],
+          "rarity": "core"
+        },
+        {
+          "id": 512102,
+          "name": "Crimson Cascade",
+          "desc": "The shield bash of Crimson Slam (Main Skill) deals an additional instance of <color=#0abec5>&Param1&</color> of ATK as Ignis Skill DMG.\u000bThe shield bash of Crimson Slam: Blazing (Enhanced Main Skill) deals an additional instance of <color=#0abec5>&Param2&</color> of ATK as Ignis Skill DMG.",
+          "params": [
+            "104%/120%/136%/183%/197%/212%/241%/254%/266%/293%/313%/332%/351%",
+            "209%/240%/272%/366%/395%/424%/483%/508%/533%/585%/627%/664%/702%"
+          ],
+          "rarity": "core"
+        },
+        {
+          "id": 512103,
+          "name": "Crimson Flurry",
+          "desc": "Increases Blazing Cleave's attack range, dealing <color=#0abec5>&Param1&</color> of ATK as AoE Ignis Auto Attack DMG.\u000bWhen Blazing Cleave deals DMG, applies Blaze Brand for &Param4&s, up to &Param5& stacks. When Blazing Cleave deals DMG to an enemy with Blaze Brand, increases Blazing Cleave's &Param2& by <color=#0abec5>&Param3&</color> for each stack of Blaze Brand.",
+          "params": [
+            "225%/259%/293%/394%/425%/457%/520%/547%/574%/630%/675%/716%/756%",
+            "DMG multiplier",
+            "9%",
+            8,
+            4
+          ],
+          "rarity": "core"
+        },
+        {
+          "id": 512104,
+          "name": "Blazing Echo",
+          "desc": "When Kaede casts Blazing Cleave, she strikes 1 additional time.\u000bWhen gaining ##Searing Flame#4059#, increases Kaede's &Param1& by <color=#0abec5>&Param2&</color> for &Param3&s.",
+          "params": [
+            "Auto Attack DMG",
+            "20%",
+            10
+          ],
+          "rarity": "core"
+        }
+      ],
+      "mainNormal": [
+        {
+          "id": 512105,
+          "name": "Hexblade Tempering",
+          "desc": "When Whirling Hexblade deals DMG, it deals an additional instance of <color=#ec6d21>&Param1&</color> of ATK as Ignis Skill DMG.",
+          "params": [
+            "45%/72%/99%/126%/153%/180%/198%/212%/225%"
+          ],
+          "rarity": "rare"
+        },
+        {
+          "id": 512106,
+          "name": "Hexblade Resonance",
+          "desc": "When Whirling Hexblade deals DMG, increases Ignis Trekkers' &Param1& in the squad by <color=#ec6d21>&Param2&</color> for &Param3&s.",
+          "params": [
+            "Skill DMG",
+            "12%/19.2%/26.4%/33.6%/40.8%/48%/52.8%/56.4%/60%",
+            8,
+            1
+          ],
+          "rarity": "common"
+        },
+        {
+          "id": 512107,
+          "name": "Emberheat Pursuit",
+          "desc": "While ##Searing Flame#4059# is active, when a Support Trekker deals Skill DMG to an enemy, Kaede deals <color=#ec6d21>&Param1&</color> of ATK as Ignis Skill DMG to that enemy, up to once every 1s.\u000bThis DMG is considered DMG dealt by Whirling Hexblade.",
+          "params": [
+            "45%/72%/99%/126%/153%/180%/198%/212%/226%"
+          ],
+          "rarity": "common"
+        },
+        {
+          "id": 512108,
+          "name": "Blazing Variant",
+          "desc": "Increases Kaede's &Param1& by <color=#ec6d21>&Param2&</color>.\u000bWhile ##Searing Flame#4059# is active, replaces the 3rd hit of Kaede's Auto Attack with Blazing Cleave, which is unleashed immediately after the 1st hit.\u000bBlazing Cleave can trigger ##Ignis Mark#1016# and generate Flamebloom: deals <color=#fb8037>&Param3&</color> of ATK as AoE Ignis Mark DMG and applies ##Ember Stamen#4062#.",
+          "params": [
+            "Auto Attack DMG",
+            "15%/24%/33%/42%/51%/60%/66%/70.5%/75%",
+            "28%/36%/45%/53%/61%/70%/78%/86%/95%",
+            "ATK",
+            "-2%",
+            3
+          ],
+          "rarity": "rare"
+        },
+        {
+          "id": 512109,
+          "name": "Blazing Momentum",
+          "desc": "When Blazing Cleave deals DMG to enemies with ##Ignis Mark#1016#, increases Kaede's &Param1& by <color=#ec6d21>&Param2&</color> for &Param3&s.",
+          "params": [
+            "Auto Attack DMG",
+            "15%/24%/33%/42%/51%/60%/66%/70.5%/75%",
+            8,
+            1
+          ],
+          "rarity": "common"
+        },
+        {
+          "id": 512110,
+          "name": "Forests Aflame",
+          "desc": "Increases Kaede's &Param1& dealt to elite or higher-tier targets by <color=#ec6d21>&Param2&</color>.\u000bIncreases Blazing Cleave's &Param3& by <color=#ec6d21>&Param4&</color>.",
+          "params": [
+            "Auto Attack DMG",
+            "5%/8%/11%/14%/17%/20%/22%/23.5%/25%",
+            "DMG multiplier",
+            "7.5%/12%/16.5%/21%/25.5%/30%/34%/37.5%/40%"
+          ],
+          "rarity": "common"
+        },
+        {
+          "id": 512111,
+          "name": "Sisterly Wish",
+          "desc": "When the squad consists entirely of Ignis Trekkers or Petal Bloom members, increases the squad's &Param1& by <color=#ec6d21>&Param2&</color> and further increases Versatile Trekkers' &Param3& by <color=#ec6d21>&Param4&</color>.",
+          "params": [
+            "ATK",
+            "10%/16%/22%/28%/34%/40%/44%/47%/50%",
+            "ATK",
+            "10%/16%/22%/28%/34%/40%/44%/47%/50%"
+          ],
+          "rarity": "rare"
+        },
+        {
+          "id": 512112,
+          "name": "Sisterly Composure",
+          "desc": "When dodging, increases Kaede's &Param1& by <color=#ec6d21>&Param2&</color> for &Param3&s.",
+          "params": [
+            "ATK",
+            "12%/19.2%/26.4%/33.6%/40.8%/48%/52.8%/56.4%/60%",
+            8
+          ],
+          "rarity": "common"
+        },
+        {
+          "id": 512113,
+          "name": "Sisterly Guard",
+          "desc": "When Kaede triggers ##Ignis Mark#1016#, she gains a shield equal to <color=#fb8037>&Param1&</color> of Max Base HP for &Param2&s. This effect can be triggered once every 12s.",
+          "params": [
+            "3.7%/6%/8.2%/10.5%/12.7%/15%/16%/17%/18%",
+            6
+          ],
+          "rarity": "common"
+        }
+      ],
+      "supportCore": [
+        {
+          "id": 512121,
+          "name": "Wheelspin Unending",
+          "desc": "Enhances Spark Wheel, dealing <color=#0abec5>&Param1& x4</color> of ATK as Ignis Skill DMG.\u000bWhile ##Sanctuary#4060# is active, grants Kaede 1 stack of ##Whirlblade#4061# when Spark Wheel or Whirling Hexblade lands a crit hit.\u000bCan gain up to 1 stack of ##Whirlblade#4061# every 0.75s.",
+          "params": [
+            "105%/121%/137%/184%/199%/214%/243%/256%/268%/295%/316%/335%/353%"
+          ],
+          "rarity": "core"
+        },
+        {
+          "id": 512122,
+          "name": "Whirling Surge",
+          "desc": "After casting Ember Sanctuary (Support Skill), periodically gains ##Whirlblade#4061#, up to 6 stacks.\u000bWhile ##Sanctuary#4060# is active, each time Kaede gains ##Whirlblade#4061#, she fires a Whirling Hexblade from the Main Trekker at their target, dealing <color=#0abec5>&Param1&</color> of ATK as Ignis Skill DMG and applying ##Ignis Mark: Sacred Flame#2013#.",
+          "params": [
+            "162%/187%/211%/284%/307%/330%/375%/395%/414%/455%/487%/516%/546%"
+          ],
+          "rarity": "core"
+        },
+        {
+          "id": 512123,
+          "name": "Ember Combo",
+          "desc": "For a period of time after casting Ember Sanctuary (Support Skill), Kaede assists the Main Trekker's attacks.\u000bWhile assisting, Kaede alternates the 1st hit of her Auto Attack and Crimson Lunge against enemies.\u000bEach time Crimson Lunge is cast, increases Kaede's &Param2& by <color=#0abec5>&Param3&</color> for &Param4&s, up to &Param5& stacks.",
+          "params": [
+            "",
+            "Auto Attack DMG",
+            "10%",
+            6,
+            3
+          ],
+          "rarity": "core"
+        },
+        {
+          "id": 512124,
+          "name": "Scarlet Weave",
+          "desc": "When casting Crimson Lunge, Kaede unleashes an additional Crimson Lunge, dealing <color=#0abec5>&Param1&</color> of ATK as Ignis Auto Attack DMG.\u000bIncreases Crimson Lunge's &Param2& by <color=#0abec5>&Param3&</color>.",
+          "params": [
+            "429%/493%/557%/750%/810%/870%/990%/1041%/1093%/1200%/1286%/1363%/1440%",
+            "Auto Attack Crit Rate",
+            "20%"
+          ],
+          "rarity": "core"
+        }
+      ],
+      "supportNormal": [
+        {
+          "id": 512125,
+          "name": "Hexblade Overflow",
+          "desc": "Increases max ##Whirlblade#4061# stacks to <color=#ec6d21>&Param1&</color>.\u000bAfter ##Whirlblade#4061# reaches 10 stacks, each time Whirling Hexblade is fired, 1 additional blade is fired.\u000bWhen Whirling Hexblade deals DMG, increases enemies' &Param2& by <color=#ec6d21>&Param3&</color> for &Param4&s, up to &Param5& stacks.",
+          "params": [
+            "10/10/12/12/14/16/16/16/16",
+            "Ignis DMG Taken",
+            "0.5%/0.8%/1.1%/1.4%/1.7%/2%/2.2%/2.3%/2.5%",
+            3,
+            12
+          ],
+          "rarity": "rare"
+        },
+        {
+          "id": 512126,
+          "name": "Amplified Spin",
+          "desc": "After gaining ##Whirlblade#4061#, increases Spark Wheel and Whirling Hexblade's &Param1& by <color=#ec6d21>&Param2&</color>.\u000bWhen ##Whirlblade#4061# reaches 10 stacks, Whirling Hexblade increases enemies' &Param3& by <color=#ec6d21>&Param4&</color> for &Param5&s, up to &Param6& stacks.",
+          "params": [
+            "Skill Crit Rate",
+            "5%/8%/11%/14%/17%/20%/20%/20%/20%",
+            "Ignis DMG Taken",
+            "0.7%/1.2%/1.6%/2.1%/2.5%/3%/3.4%/3.7%/4%",
+            3,
+            12
+          ],
+          "rarity": "common"
+        },
+        {
+          "id": 512127,
+          "name": "Whirl Resonance",
+          "desc": "When ##Whirlblade#4061# reaches 10 stacks, increases Kaede's &Param1& by <color=#ec6d21>&Param2&</color> for &Param3&s.\u000bWhen Kaede is off the field, after the Main Trekker triggers ##Ignis Mark#1016# and generates ##Conflagration#4025#, increases the squad's &Param4& by <color=#ec6d21>&Param5&</color> for &Param6&s.",
+          "params": [
+            "ATK",
+            "15%/24%/33%/42%/51%/60%/66%/70.5%/75%",
+            8,
+            "Skill Crit Rate",
+            "7.5%/12%/16.5%/21%/25.5%/30%/30%/30%/30%",
+            4,
+            1
+          ],
+          "rarity": "common"
+        },
+        {
+          "id": 512128,
+          "name": "Crimson Riposte",
+          "desc": "Within 15s after the Main Trekker triggers ##Ignis Mark#1016#, Kaede's next Crimson Lunge is cast twice in a row.\u000bIncreases the &Param1& of Kaede's Crimson Lunge by <color=#ec6d21>&Param2&</color>. When Crimson Lunge deals DMG, increases enemies' &Param3& by <color=#ec6d21>&Param4&</color> for &Param5&s, up to &Param6& stacks.",
+          "params": [
+            "Crit DMG",
+            "7.5%/12%/16.5%/21%/25.5%/30%/30%/30%/30%",
+            "Ignis DMG Taken",
+            "1.5%/2.4%/3.3%/4.2%/5.1%/6%/6.6%/7%/7.5%",
+            4,
+            4
+          ],
+          "rarity": "rare"
+        },
+        {
+          "id": 512129,
+          "name": "Radiant Burst",
+          "desc": "If there is an Ignis Vanguard Trekker or another Petal Bloom member in the squad, casting Crimson Lunge increases the squad's &Param1& by <color=#ec6d21>&Param2&</color> for &Param3&s, up to &Param4& stacks.",
+          "params": [
+            "ATK",
+            "5%/8%/11%/14%/17%/20%/22%/23.5%/25%",
+            3,
+            4
+          ],
+          "rarity": "common"
+        },
+        {
+          "id": 512130,
+          "name": "Frontline Rally",
+          "desc": "When Kaede is on the battlefield, after the Main Trekker's Auto Attack DMG lands a crit hit, increases Kaede's &Param1& by <color=#ec6d21>&Param2&</color> for &Param3&s, up to &Param4& stacks.\u000bFor the next &Param3&s, Kaede's Auto Attack DMG increases enemies' &Param5& by <color=#ec6d21>&Param6&</color> for &Param7&s, up to &Param8& stacks.",
+          "params": [
+            "Auto Attack DMG",
+            "3.1%/5%/6.8%/8.7%/10.6%/12.5%/13.7%/14.6%/15.6%",
+            8,
+            4,
+            "Ignis DMG Taken",
+            "0.7%/1.2%/1.6%/2.1%/2.5%/3%/3.4%/3.8%/4%",
+            2,
+            12
+          ],
+          "rarity": "common"
+        },
+        {
+          "id": 512131,
+          "name": "Sisterly Encouragement",
+          "desc": "When the squad consists only of Ignis Trekkers or Petal Bloom members, increases the squad's &Param1& by <color=#ec6d21>&Param2&</color> and further increases Versatile and Support Trekkers' &Param3& by <color=#ec6d21>&Param4&</color>.",
+          "params": [
+            "Crit DMG",
+            "15%/24%/33%/42%/51%/60%/66%/70.5%/75%",
+            "Crit Rate",
+            "7.5%/12%/16.5%/21%/25.5%/30%/30%/30%/30%"
+          ],
+          "rarity": "rare"
+        },
+        {
+          "id": 512132,
+          "name": "Sisterly Sanctuary",
+          "desc": "When the Main Trekker takes DMG, immediately grants them a shield equal to <color=#ec6d21>&Param1&</color> of Kaede's Max Base HP for &Param2&s. This effect can be triggered once every 12s.",
+          "params": [
+            "3.7%/6%/8.2%/10.5%/12.7%/15%/16%/17%/18%",
+            6
+          ],
+          "rarity": "common"
+        },
+        {
+          "id": 512133,
+          "name": "Maplewoods Aflame",
+          "desc": "After any Ignis Trekker in the squad triggers ##Ignis Mark#1016#, increases Kaede's &Param1& by <color=#ec6d21>&Param2&</color> for &Param3&s, stacking up to &Param4& times.",
+          "params": [
+            "ATK",
+            "2.5%/4%/5.5%/7%/8.5%/10%/11%/11.7%/12.5%",
+            10,
+            6
+          ],
+          "rarity": "common"
+        }
+      ],
+      "common": [
+        {
+          "id": 512141,
+          "name": "Wheelspin: Unleashed",
+          "desc": "Casting Wheelspin Wildfire (Ultimate) increases Kaede's &Param1& by <color=#ec6d21>&Param2&</color> for &Param3&s.",
+          "params": [
+            "Ultimate DMG",
+            "15%/24%/33%/42%/51%/60%/66%/70.5%/75%",
+            10
+          ],
+          "rarity": "common"
+        },
+        {
+          "id": 512142,
+          "name": "Wheelspin: Stillness",
+          "desc": "When Wheelspin Wildfire (Ultimate) deals DMG, reduces enemies' &Param1& by <color=#ec6d21>&Param2&</color> for &Param3&s.",
+          "params": [
+            "ATK",
+            "-6%/-9.6%/-13.2%/-16.8%/-20.4%/-24%/-26.4%/-28.2%/-30%",
+            5
+          ],
+          "rarity": "common"
+        },
+        {
+          "id": 512143,
+          "name": "Wheelspin: Blade Renewal",
+          "desc": "While Wheelspin Wildfire (Ultimate) is active, fires 4 Wheelblades at random enemies every 2s, dealing <color=#ec6d21>&Param1&</color> of ATK as Ignis Ultimate DMG.",
+          "params": [
+            "30%/48%/66%/84%/102%/120%/132%/141%/150%"
+          ],
+          "rarity": "common"
+        }
+      ]
+    },
+    "normalAtk": {
+      "name": "Ember Barrage",
+      "desc": "Transforms the short sword to deal DMG multiple times.\u000bStrike 1: Deals <color=#fb8037>&Param1&</color> and <color=#fb8037>&Param2&</color> of ATK as Ignis Auto Attack DMG.\u000bStrike 2: Deals <color=#fb8037>&Param3&</color> of ATK as Ignis Auto Attack DMG.\u000bStrike 3: Deals <color=#fb8037>&Param4&</color> of ATK as Ignis Auto Attack DMG.",
+      "icon": "12101_Normal",
+      "energyLimit": 10.368,
+      "params": [
+        "39%/45%/51%/69%/74%/80%/91%/95%/100%/110%/118%/125%/132%",
+        "43%/49%/56%/75%/81%/87%/99%/104%/109%/120%/129%/136%/144%",
+        "48%/55%/63%/84%/91%/98%/111%/117%/123%/135%/145%/153%/162%",
+        "51%/59%/66%/89%/96%/104%/118%/124%/130%/143%/153%/162%/171%"
+      ]
+    },
+    "skill": {
+      "name": "Crimson Slam",
+      "desc": "Kaede fiercely bashes enemies with her shield, dealing <color=#fb8037>&Param2&</color> of ATK as AoE Ignis Skill DMG. The hit can trigger ##Ignis Mark#1016#, generating Flamebloom: deals <color=#fb8037>&Param5&</color> of ATK as AoE Ignis Mark DMG and applies ##Ember Stamen#4062#.\u000bWhen the shield attack deals DMG, Kaede gains ##Emberheat#4058#.\u000bAt 2 stacks of ##Emberheat#4058#, her next Main Skill is replaced with Crimson Slam: Blazing.\u000bWhen casting Crimson Slam: Blazing, Kaede raises her shield, gaining a shield equal to <color=#fb8037>&Param1&</color> of Max Base HP that lasts 8s, and fiercely bashes enemies, dealing <color=#fb8037>&Param3&</color> of ATK as AoE Ignis Skill DMG. She then unleashes Blazing Cleave on enemies, unfolding her greatsword for an all-out strike that deals <color=#fb8037>&Param4&</color> of ATK as AoE Ignis Auto Attack DMG.\u000bCasting Crimson Slam: Blazing converts all ##Emberheat#4058# into ##Searing Flame#4059#.",
+      "icon": "12101_Skill_Main",
+      "cooldown": "4s",
+      "energyLimit": 25.1868,
+      "params": [
+        "8.9%/10.2%/11.6%/15.6%/16.8%/18.1%/20.6%/21.6%/22.7%/25%/26.7%/28.3%/30%",
+        "104%/120%/136%/183%/197%/212%/241%/254%/266%/293%/313%/332%/351%",
+        "209%/240%/272%/366%/395%/424%/483%/508%/533%/585%/627%/664%/702%",
+        "113%/129%/146%/197%/213%/228%/260%/273%/287%/315%/338%/358%/378%",
+        "28%/36%/45%/53%/61%/70%/78%/86%/95%",
+        "ATK",
+        "-2%",
+        3
+      ]
+    },
+    "supportSkill": {
+      "name": "Ember Sanctuary",
+      "desc": "Kaede throws her shield to protect the Main Trekker, applying ##Sanctuary#4060#.\u000bShe then turns to the Main Trekker's target and unleashes Crimson Lunge, dealing <color=#fb8037>&Param1&</color> of ATK as Ignis Auto Attack DMG.\u000bWhen ##Sanctuary#4060# is active, fires 1 Spark Wheel at the Main Trekker's target every 1.5s, dealing <color=#fb8037>&Param3&</color> of ATK as Ignis Skill DMG and applying ##Ignis Mark: Sacred Flame#2013#.",
+      "icon": "12101_Skill_Support",
+      "cooldown": "16s",
+      "params": [
+        "429%/493%/557%/750%/810%/870%/990%/1041%/1093%/1200%/1286%/1363%/1440%",
+        12,
+        "57%/66%/74%/100%/108%/116%/132%/139%/146%/160%/171%/182%/192%"
+      ]
+    },
+    "ultimate": {
+      "name": "Wheelspin Wildfire",
+      "desc": "Kaede unfolds her shield and hurls it forward, dealing <color=#fb8037>&Param1&</color> of ATK as Ignis Ultimate DMG to enemies along its path.\u000bThe shield rapidly grows and drifts slowly onward, dealing <color=#fb8037>&Param2&</color> of ATK as Ignis Ultimate DMG every 0.5s for 8s.\u000bKaede then detonates the shield, dealing <color=#fb8037>&Param3&</color> of ATK as Ignis Ultimate DMG, and fires 4 Wheelblades at random enemies, dealing <color=#fb8037>&Param4&</color> of ATK as Ignis Ultimate DMG.",
+      "icon": "12101_Ultra",
+      "cooldown": "30s",
+      "energy": 285,
+      "params": [
+        "88%/101%/114%/153%/166%/178%/202%/213%/224%/245%/263%/279%/295%",
+        "51%/59%/66%/89%/96%/103%/118%/124%/130%/142%/153%/162%/171%",
+        "135%/155%/175%/236%/254%/273%/311%/327%/343%/377%/404%/428%/452%",
+        "43%/49%/56%/75%/81%/87%/99%/104%/109%/120%/129%/136%/144%"
+      ]
+    }
+  },
   "123": {
     "name": "Ann",
     "element": "Ventus",
@@ -6158,7 +6572,7 @@
         {
           "id": 512508,
           "name": "Frost Gift",
-          "desc": "When &Param10& (Main Skill) deals DMG to a normal target with ##Frozen#1002#, there is a &Param1& chance to trigger ##Shattered Ice#2007#.\u000bWhen dealing DMG to an elite or boss target with ##Chill#1027#/##Frozen#1002#, there is a &Param1& chance to increase the DMG dealt by <color=#ec6d21>&Param2&</color>.",
+          "desc": "When &Param10& (Main Skill) deals DMG to a normal target with ##Frozen#1002#, there is a &Param1& chance to trigger ##Shattered Ice#2007#.\u000bWhen &Param10& (Main Skill) deals DMG to an elite or boss target with ##Chill#1027#/##Frozen#1002#, there is a &Param1& chance to increase the DMG dealt by <color=#ec6d21>&Param2&</color>.",
           "params": [
             "50%",
             "19%/31%/42%/54%/65%/77%/88%/100%/111%",
@@ -8371,12 +8785,12 @@
     "element": "Ventus",
     "star": 5,
     "source": [
-      "Limited",
-      "Premium",
+      "Permanent",
+      "Standard",
       "Recruit",
       "Gacha",
       "Banner",
-      "p2w"
+      "f2p"
     ],
     "potential": {
       "mainCore": [
@@ -8607,7 +9021,7 @@
         {
           "id": 513328,
           "name": "Flower Formation: Convergence",
-          "desc": "Increases Flower Formation's &Param1& by <color=#ec6d21>&Param2&</color>. When there are 2 or more targets caught in Flower Formation, additionally increases its DMG by <color=#ec6d21>&Param4&</color>.",
+          "desc": "Increases Flower Formation's &Param1& by <color=#ec6d21>&Param2&</color>. When there are more than 2 targets caught in Flower Formation, additionally increases its DMG by <color=#ec6d21>&Param4&</color>.",
           "params": [
             "Skill DMG",
             "15%/24%/33%/42%/51%/59%/68%/77%/86%",
@@ -9695,7 +10109,7 @@
         {
           "id": 513721,
           "name": "Chain Detonation",
-          "desc": "Increases the &Param1& of jump slam explosions from Armed Assault (Support Skill) by <color=#0abec5>&Param2&</color>. Increases the number of explosions of each jump slam by 1. Resets when the Support Skill ends.",
+          "desc": "Increases the &Param1& of jump slam explosions from Armed Assault (Support Skill) by <color=#0abec5>&Param2&</color>. Each jump slam triggers 1 more explosion than the last. Resets when the Support Skill ends.",
           "params": [
             "Skill Crit Rate",
             "20%"
@@ -13691,7 +14105,7 @@
         {
           "id": 515027,
           "name": "Radiant Ascent",
-          "desc": "Thunder Domain can knock targets into the air. Also increases its Skill DMG to airborne targets by <color=#ec6d21>&Param2&</color>.",
+          "desc": "Thunder Domain can knock targets into the air. Also increases its Skill DMG to targets lost control by <color=#ec6d21>&Param2&</color>.",
           "params": [
             "Divine Thunderquake",
             "13%/21%/29%/36%/44%/52%/60%/68%/75%"
@@ -15548,7 +15962,7 @@
         {
           "id": 515833,
           "name": "Fairy Tale Rule",
-          "desc": "When the squad contains only Ignis characters, Gift Box Shell increases the target's &Param1& by <color=#ec6d21>&Param2&</color> for &Param3&s upon dealing DMG to the target.",
+          "desc": "When the squad contains only Ignis Trekkers, Gift Box Shell increases the target's &Param1& by <color=#ec6d21>&Param2&</color> for &Param3&s upon dealing DMG to the target.",
           "params": [
             "Ignis DMG Taken",
             "15%/24%/33%/42%/51%/60%/63%/66%/69%",
@@ -16614,7 +17028,7 @@
         {
           "id": 516121,
           "name": "Tactical Co-Draw",
-          "desc": "Extends Observation Point duration by 10s. Up to 2 Observation Points can be present at the same time. Reduces Tactical Mapping's DMG dealing Interval and it can deal damage to the same target at most once per second. In an all-Terra squad, when Tactical Mapping deals DMG, increases the target's &Param1& by <color=#0abec5>&Param2&</color> for &Param3&s, stacking up to &Param4& times.",
+          "desc": "Extends Observation Point duration by 10s, letting you have up to 2 active points at once. Reduces Tactical Mapping's attack interval, dealing DMG to the same target at most once every 1s. In an all-Terra squad, Tactical Mapping DMG increases the target's &Param1& by <color=#0abec5>&Param2&</color> for &Param3&s, up to &Param4& stacks.",
           "params": [
             "Terra DMG Taken",
             "6.7%",
@@ -16682,7 +17096,7 @@
         {
           "id": 516127,
           "name": "Ascending Draw Zone",
-          "desc": "Each time Leafia casts Area Plotting (Support Skill), Observation Points tier up 2 times when tiering up. When Tactical Mapping deals DMG, increases its &Param1& by <color=#ec6d21>&Param2&</color> for &Param3&s, stacking up to &Param4& times.",
+          "desc": "Each time Leafia casts Area Plotting (Support Skill), Observation Points tier up 2 times at once. Tactical Mapping DMG increases its &Param1& by <color=#ec6d21>&Param2&</color> for &Param3&s, up to &Param4& stacks.",
           "params": [
             "Terra DMG",
             "3%/4.8%/6.6%/8.4%/10.2%/12%/13.8%/15.6%/17.4%",

@@ -1258,7 +1258,7 @@
     ],
     "mainSkill": {
       "name": "Aromatic Steam",
-      "desc": "Increases the Skill DMG of Aqua Trekkers in the squad by <color=#ec6d21>{1}</color>.\u000bIf the main Trekker's HP is above {2}, increases the DMG of this hit by <color=#ec6d21>{3}</color>.",
+      "desc": "Increases the Skill DMG of Aqua Trekkers in the squad by <color=#ec6d21>{1}</color>.\u000bWhen any Aqua Trekker deals Skill DMG, if the Main Trekker's HP is above {2}, increases the DMG of this hit by <color=#ec6d21>{3}</color>.",
       "icon": "DiscSkill_4",
       "p1": "7.5%,80%,8%"
     },
@@ -3058,12 +3058,12 @@
     "star": 5,
     "source": [
       "Signature",
-      "Limited",
-      "Premium",
+      "Permanent",
+      "Standard",
       "Recruit",
       "Gacha",
       "Banner",
-      "p2w"
+      "f2p"
     ],
     "maxStat": {
       "ATK": 981,
@@ -3220,7 +3220,7 @@
     ],
     "mainSkill": {
       "name": "Fireworks",
-      "desc": "The main Ignis Trekker gains {1} stacks of Explosive Flame after casting a skill. Each stack increases Auto Attack DMG by <color=#ec6d21>{2}</color>, stacking up to {3} times. Each ammo used by the main Ignis Trekker grants one additional stack.\u000bWhen Explosive Flame is at max stacks, increases the main Ignis Trekker's Ignis Auto Attack DMG to targets by <color=#ec6d21>{4}</color> for {5}s. All Explosive Flame stacks are removed after {6}s.",
+      "desc": "The Main Ignis Trekker gains {1} stacks of Explosive Flame after casting a skill. Each stack increases Auto Attack DMG by <color=#ec6d21>{2}</color>, stacking up to {3} times. Each ammo used by the Main Ignis Trekker grants one additional stack.\u000bWhen Explosive Flame is at max stacks, the Main Ignis Trekker's Auto Attack DMG inflicts the following on the target: increases Ignis Auto Attack DMG taken by <color=#ec6d21>{4}</color> for {5}s. All Explosive Flame stacks are removed after {6}s.",
       "icon": "DiscSkill_214017",
       "p1": "3,7%,10,10%,12,3"
     },
@@ -4194,7 +4194,7 @@
     },
     "secondarySkill2": {
       "name": "Buried Past",
-      "desc": "When the target is killed, if the main Trekker is inflicted with Boulder, increases Terra squadmates' ATK by <color=#ec6d21>{1}</color> for {2}s, stacking up to {3} times.",
+      "desc": "When the target is eliminated, if the Main Trekker is inflicted with Boulder, increases Terra squadmates' Skill DMG by <color=#ec6d21>{1}</color> for {2}s, stacking up to {3} times.",
       "icon": "DiscSkill_4",
       "p1": "1.6%,4,5",
       "req1": {
@@ -4250,7 +4250,7 @@
     },
     "secondarySkill1": {
       "name": "Iron Love Embrace",
-      "desc": "Increases Terra Trekkers' ATK by <color=#ec6d21>{1}</color>.\u000bWhen any Terra Trekker deals Skill DMG, if a support Terra Trekker is on the battlefield, increases the Skill DMG by <color=#ec6d21>{2}</color>.",
+      "desc": "Increases Terra Trekkers' ATK by <color=#ec6d21>{1}</color>.\u000bWhen any Terra Trekker deals Skill DMG, if a Support Terra Trekker is on the battlefield, increases this Skill DMG by <color=#ec6d21>{2}</color>.",
       "icon": "DiscSkill_1",
       "p1": "2.5%,5%",
       "req1": {
@@ -4768,7 +4768,7 @@
     },
     "secondarySkill2": {
       "name": "Blossom's Requiring",
-      "desc": "After the main Terra Trekker deals DMG to targets inflicted with Spring Blossom {1} times, increases Terra squadmates' Skill DMG by <color=#ec6d21>{2}</color> for {3}s.",
+      "desc": "After the Main Terra Trekker deals Skill DMG to targets inflicted with Spring Blossom {1} times, increases Terra squadmates' Skill DMG by <color=#ec6d21>{2}</color> for {3}s.",
       "icon": "DiscSkill_4",
       "p1": "10,10%,5",
       "req1": {
@@ -4834,7 +4834,7 @@
     },
     "secondarySkill2": {
       "name": "Lunar Mirage",
-      "desc": "When an Umbra Versatile Trekker deals Ultimate DMG to a target with max stacks of Dark Sakura, the Main Umbra Trekker gains Flower Feast for {1}s.\u000bWhen the Main Umbra Trekker with Flower Feast triggers a mark that inflicts ##Dark Burn#2028#, increases own Skill Crit Rate by <color=#ec6d21>{2}</color> for {3}s.\u000bWhen the Main Umbra Trekker with Flower Feast triggers a mark to activate the effects of ##Dark Shackles#2020#, increases own Auto Attack Crit DMG by <color=#ec6d21>{4}</color> for {5}s.",
+      "desc": "When an Umbra Versatile Trekker deals Ultimate DMG to a target with max stacks of Dark Sakura, the Main Umbra Trekker gains Flower Feast for {1}s.\u000bWhen the Main Umbra Trekker with Flower Feast triggers a mark that inflicts ##Dark Burn#2028#, increases own Skill Crit Rate by <color=#ec6d21>{2}</color> for {3}s.\u000bWhen the Main Umbra Trekker with Flower Feast triggers a mark that inflicts ##Dark Shackles#2020#, increases own Skill Crit DMG by <color=#ec6d21>{4}</color> for {5}s.",
       "icon": "DiscSkill_3",
       "p1": "5,7.5%,30,15%,30",
       "req1": {
@@ -6183,6 +6183,134 @@
     "support": {
       "Melody of Skill": 7,
       "Melody of Terra": 7
+    }
+  },
+  "214070": {
+    "name": "Labor of Love",
+    "element": "Ignis",
+    "star": 5,
+    "source": [
+      "Signature",
+      "Limited",
+      "Premium",
+      "Recruit",
+      "Gacha",
+      "Banner",
+      "p2w"
+    ],
+    "maxStat": {
+      "ATK": 981,
+      "Ignis DMG": "15%"
+    },
+    "dupe": [
+      {
+        "ATK": 130
+      },
+      {
+        "ATK": 260
+      },
+      {
+        "ATK": 390
+      },
+      {
+        "ATK": 520
+      },
+      {
+        "ATK": 650
+      }
+    ],
+    "mainSkill": {
+      "name": "Labor of Love",
+      "desc": "When the Main Trekker gains a Shield, Ignis Versatile Trekkers gain Mapleflame: increases Ignis DMG by <color=#ec6d21>{1}</color> for {2}s.\u000bWhen a Trekker with Mapleflame deals Skill DMG, increases the target's Ignis Skill DMG Taken by <color=#ec6d21>{3}</color> and Ignis Auto Attack DMG Taken by <color=#ec6d21>{4}</color> for {5}s.",
+      "icon": "DiscSkill_214070",
+      "p1": "30%,15,15%,10%,6"
+    },
+    "secondarySkill1": {
+      "name": "Maple Waltz",
+      "desc": "Increases the squad's Ignis DMG by <color=#ec6d21>{1}</color>.\u000bAfter an Ignis Versatile Trekker deals Skill DMG, increases Skill Crit DMG of Ignis Trekkers and Petal Bloom members in the squad by <color=#ec6d21>{2}</color> for {3}s.\u000bAfter an Ignis Versatile Trekker deals Auto Attack DMG, increases Auto Attack Crit DMG of Ignis Trekkers and Petal Bloom members in the squad by <color=#ec6d21>{4}</color> for {5}s.",
+      "icon": "DiscSkill_3",
+      "p1": "4%,15%,5,15%,5",
+      "req1": {
+        "Melody of Pummel": 10,
+        "Melody of Ignis": 10
+      }
+    },
+    "secondarySkill2": {
+      "name": "Tapestry of Flame",
+      "desc": "When a Versatile Trekker gains Mapleflame, increases Auto Attack and Skill DMG of Ignis Trekkers and Petal Bloom members in the squad by <color=#ec6d21>{1}</color> for {2}s.",
+      "icon": "DiscSkill_4",
+      "p1": "9%,15",
+      "req1": {
+        "Melody of Pummel": 15,
+        "Melody of Luck": 15,
+        "Melody of Ignis": 15
+      }
+    },
+    "support": {
+      "Melody of Pummel": 4,
+      "Melody of Ignis": 10
+    }
+  },
+  "214071": {
+    "name": "Welcome Back",
+    "element": "Ignis",
+    "star": 5,
+    "source": [
+      "Event",
+      "Shop",
+      "f2p"
+    ],
+    "maxStat": {
+      "ATK": 883,
+      "Ignis DMG": "12%"
+    },
+    "dupe": [
+      {
+        "ATK": 130
+      },
+      {
+        "ATK": 260
+      },
+      {
+        "ATK": 390
+      },
+      {
+        "ATK": 520
+      },
+      {
+        "ATK": 650
+      }
+    ],
+    "mainSkill": {
+      "name": "Welcome Home",
+      "desc": "When the Main Trekker gains a Shield, Ignis Versatile Trekkers gain Hearthfire: increases ATK by <color=#ec6d21>{1}</color> for {2}s.\u000bWhen a Trekker with Hearthfire deals Auto Attack DMG, increases the Ignis Main Trekker's Skill DMG by <color=#ec6d21>{3}</color> for {4}s.",
+      "icon": "DiscSkill_214071",
+      "p1": "6%,15,7.5%,15"
+    },
+    "secondarySkill1": {
+      "name": "Kindled as One",
+      "desc": "Increases ATK of Ignis Trekkers and Petal Bloom members in the squad by <color=#ec6d21>{1}</color>.\u000bHearthfire gains an additional effect: increases Auto Attack DMG by <color=#ec6d21>{2}</color>.",
+      "icon": "DiscSkill_4",
+      "p1": "2%,3%",
+      "req1": {
+        "Melody of Burst": 10,
+        "Melody of Ignis": 10
+      }
+    },
+    "secondarySkill2": {
+      "name": "Guiding Hearthlight",
+      "desc": "When a Versatile Trekker gains Hearthfire, increases Skill DMG of Ignis Trekkers and Petal Bloom members in the squad by <color=#ec6d21>{1}</color> for {2}s.",
+      "icon": "DiscSkill_1",
+      "p1": "5%,15",
+      "req1": {
+        "Melody of Pummel": 15,
+        "Melody of Skill": 15,
+        "Melody of Ignis": 15
+      }
+    },
+    "support": {
+      "Melody of Burst": 7,
+      "Melody of Ignis": 7
     }
   }
 }
