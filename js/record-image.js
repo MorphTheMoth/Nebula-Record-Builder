@@ -402,7 +402,7 @@ function renderRecordImage(b64, options = {}) {
 
     const pbW = RP + NW + IG + PW + RP;
     const potSum = allPots.reduce((s, p) => s + p.level, 0);
-    totalPotCount += potSum;
+    if (slot < 3) totalPotCount += potSum;
     elements.push({ t: 'portrait', x, w: pbW, img: charImg, name, slot, charId, variant, potSum });
     x += pbW;
 
