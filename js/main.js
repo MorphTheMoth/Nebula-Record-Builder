@@ -521,6 +521,7 @@ async function init() {
       let editUrl = window.location.protocol + '//' + window.location.host + window.location.pathname + '?r=' + encodeURIComponent(png) + (prioStr ? '&p=' + encodeURIComponent(prioStr) : '') + (bonusData ? '&b=' + encodeURIComponent(bonusData) : '');
       if (tagsParam) editUrl += '&l=' + encodeURIComponent(tagsParam);
       if (typeof EMBLEM_PARAM_RAW !== 'undefined' && EMBLEM_PARAM_RAW) editUrl += '&e=' + encodeURIComponent(EMBLEM_PARAM_RAW);
+      if (typeof MELODY_NOTES_PARAM_RAW !== 'undefined' && MELODY_NOTES_PARAM_RAW) editUrl += '&m=' + encodeURIComponent(MELODY_NOTES_PARAM_RAW);
       const themeParam = urlParams.get('h') ?? urlParams.get('theme');
       if (themeParam) editUrl += '&h=' + encodeURIComponent(themeParam);
       if (orderParam) editUrl += '&o=' + encodeURIComponent(orderParam);
@@ -637,6 +638,13 @@ async function init() {
     updatePotentials();
     generate();
     if (typeof refreshCharBadges === 'function') refreshCharBadges();
+  }
+
+  // `?m=` is the Log Viewer's melody/sub-note handoff, same one-shot rule as `?e=`.
+  if (typeof parseMelodyNotesParam === 'function' && (typeof VANILLA_MODE === 'undefined' || !VANILLA_MODE)
+      && parseMelodyNotesParam(MELODY_NOTES_PARAM_RAW)) {
+    updateNotes();
+    generate();
   }
 
   const extrasJson = sessionStorage.getItem('nrb-load-extras');

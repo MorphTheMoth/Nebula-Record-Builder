@@ -23,6 +23,7 @@ function parseEmblemParam(str) {
         if (cut < 0) continue;
         const cId = String(parseInt(part.slice(0, cut), 10));
         if (!cId || cId === 'NaN') continue;
+        touched = true;
         const emblems = part.slice(cut + 1).split('/');
         emblems.forEach((emblem, e) => {
             if (e > 2) return;
@@ -37,12 +38,39 @@ function parseEmblemParam(str) {
                 }
                 emblemStats[key] = String(entry.Id);
                 emblemStatGroups[key] = String(entry.TypeId);
-                touched = true;
             });
         });
-        if (touched && typeof computeEmblemBonuses === 'function') computeEmblemBonuses(cId);
+        if (typeof computeEmblemBonuses === 'function') computeEmblemBonuses(cId);
     }
     return touched;
+}
+
+// Melody / sub-note handoff param: `?m=` (alias `melody`).
+//
+// Same handoff-only rule as `?e=`: nothing else in the app reads or writes it
+// (`?n=` / `notes` is already taken by canvas notes). Format:
+//
+//   m=<noteId>:<count>;<noteId>:<count>;...
+//
+// Unknown note ids and non-numeric counts are ignored. When at least one valid
+// entry is present, every NOTE_IDS entry is zeroed first so absent notes don't
+// fall back to stale localStorage values or the default 20.
+function parseMelodyNotesParam(str) {
+    if (!str || typeof NOTE_IDS === 'undefined' || typeof noteCounts === 'undefined') return false;
+    const validIds = new Set(NOTE_IDS);
+    const parsed = new Map();
+    for (const part of String(str).split(/[;,]/)) {
+        const cut = part.indexOf(':');
+        if (cut < 0) continue;
+        const id = parseInt(part.slice(0, cut), 10);
+        const cnt = parseInt(part.slice(cut + 1), 10);
+        if (!validIds.has(id) || !Number.isFinite(cnt)) continue;
+        parsed.set(id, Math.max(0, Math.min(9999, cnt)));
+    }
+    if (!parsed.size) return false;
+    for (const id of NOTE_IDS) noteCounts[id] = 0;
+    for (const [id, cnt] of parsed) noteCounts[id] = cnt;
+    return true;
 }
 
 // Read once, at script load: the app strips the query string with
@@ -52,5 +80,12 @@ const EMBLEM_PARAM_RAW = (() => {
     try {
         const params = new URLSearchParams(window.location.search.replace(/\+/g, '%2B'));
         return params.get('e') ?? params.get('emblems');
+    } catch { return null; }
+})();
+
+const MELODY_NOTES_PARAM_RAW = (() => {
+    try {
+        const params = new URLSearchParams(window.location.search.replace(/\+/g, '%2B'));
+        return params.get('m') ?? params.get('melody');
     } catch { return null; }
 })();
