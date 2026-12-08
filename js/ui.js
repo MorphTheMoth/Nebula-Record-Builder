@@ -1191,6 +1191,25 @@ function renderDiscOutput() {
   };
 
   btnRow.appendChild(copyBtn);
+
+  const lvlSel = document.createElement('select');
+  lvlSel.className = 'disc-level-select';
+  lvlSel.id = 'discLevelSelect';
+  lvlSel.title = 'Disc level';
+  [80, 90].forEach(lv => {
+    const opt = document.createElement('option');
+    opt.value = String(lv);
+    opt.textContent = `lv${lv}`;
+    lvlSel.appendChild(opt);
+  });
+  lvlSel.value = String(discLevel);
+  lvlSel.onchange = () => {
+    discLevel = lvlSel.value === '90' ? 90 : 80;
+    try { localStorage.setItem('nrb-disc-level', String(discLevel)); } catch (e) {}
+    updateDiscOutputText();
+  };
+  btnRow.appendChild(lvlSel);
+
   panel.appendChild(btnRow);
 
   updateDiscOutputText();
@@ -1201,7 +1220,7 @@ function updateDiscOutputText() {
   if (!outEl) return;
   const lines = selectedDiscs
     .filter(id => id)
-    .map(id => `disc ${id} lv80 a8 c${(discCopies[id] || 1) - 1} @${playerId}`);
+    .map(id => `disc ${id} lv${discLevel} a8 c${(discCopies[id] || 1) - 1} @${playerId}`);
   outEl.textContent = lines.length ? lines.join('\n')+'\n' : '—';
 }
 

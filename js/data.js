@@ -116,6 +116,7 @@ let potLevels = {};
 let potTags = {}; // potId -> { pre, post } custom non-digit characters shown around the level, e.g. "p4" or "4p"
 let noteCounts = {};
 let discCopies = {};
+let discLevel = localStorage.getItem('nrb-disc-level') === '90' ? 90 : 80;
 let playerId = '10001';
 let potDescMap = {};
 let emblemStats = {};

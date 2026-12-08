@@ -442,7 +442,7 @@ function renderRecordImage(b64, options = {}) {
   }
 
   let svg = `<svg xmlns="http://www.w3.org/2000/svg" width="${svgW}" height="${svgH}" viewBox="0 0 ${svgW} ${svgH}" style="max-width:100%;height:auto;display:block;">
-<defs><clipPath id="c"><rect width="${PW}" height="${PH}" rx="4"/></clipPath><style>@font-face{font-family:'DejaVu Sans Mono';src:url('${DEJAVU_MONO_B64}')format('woff2');}.h-bdg{opacity:0;transition:opacity .12s}.h-ar:hover .h-bdg{opacity:1}.h-ar{cursor:pointer}</style></defs>
+<defs><clipPath id="c"><rect width="${PW}" height="${PH}" rx="4"/></clipPath><style>@font-face{font-family:'DejaVu Sans Mono';src:url('${DEJAVU_MONO_B64}')format('woff2');}.h-bdg-bg,.h-bdg-c,.h-bdg-p{fill-opacity:0;transition:fill-opacity .12s}.h-ar:hover .h-bdg-bg{fill-opacity:.4}.h-ar:hover .h-bdg-c{fill-opacity:.55}.h-ar:hover .h-bdg-p{fill-opacity:1}.h-ar{cursor:pointer}</style></defs>
 <rect width="${svgW}" height="${svgH}" fill="${theme.svgBg}"/>`;
 
   let titleText = '';
@@ -462,7 +462,7 @@ function renderRecordImage(b64, options = {}) {
       const ex = el.x + sp;
       if (el.t === 'portrait') {
         svg += `<rect x="${ex}" y="${ry}" width="${el.w}" height="${RH}" rx="4" fill="${theme.portrait[el.slot === 0 ? 0 : 1]}"/>`;
-        svg += `<g class="h-ar" transform="translate(${ex+RP+NW+IG},${ry+RP})" clip-path="url(#c)"><image x="${SO}" y="${SO}" width="${SW}" height="${SH}" href="${esc(el.img)}" data-remote="${esc(headImageFallbackUrl(el.charId, el.variant || '02'))}" data-step="0" onerror="headXLSvgFallback(this)" preserveAspectRatio="xMidYMid slice"/><g class="h-bdg" style="pointer-events:none"><rect x="0" y="0" width="${PW}" height="${PH}" fill="rgba(0,0,0,0.4)"/><circle cx="${PW/2}" cy="${PH/2}" r="16" fill="rgba(0,0,0,0.55)"/><g transform="translate(${PW/2},${PH/2}) rotate(-45)"><polygon points="-10,-4 -8,-4 4,-4 10,0 4,4 -8,4 -10,4" fill="#eee"/></g></g><rect x="0" y="0" width="${PW}" height="${PH}" fill="transparent" class="char-head-click" data-slot="${el.slot}" data-char-id="${el.charId}"/></g>`;
+        svg += `<g transform="translate(${ex+RP+NW+IG},${ry+RP})"><image x="${SO}" y="${SO}" width="${SW}" height="${SH}" href="${esc(el.img)}" data-remote="${esc(headImageFallbackUrl(el.charId, el.variant || '02'))}" data-step="0" onerror="headXLSvgFallback(this)" preserveAspectRatio="xMidYMid slice" clip-path="url(#c)" style="pointer-events:none;user-select:none"/></g><g class="h-ar" transform="translate(${ex+RP+NW+IG},${ry+RP})"><g class="h-bdg" style="pointer-events:none"><rect class="h-bdg-bg" x="0" y="0" width="${PW}" height="${PH}" rx="4" fill="#000" fill-opacity="0"/><circle class="h-bdg-c" cx="${PW/2}" cy="${PH/2}" r="16" fill="#000" fill-opacity="0"/><g transform="translate(${PW/2},${PH/2}) rotate(-45)"><polygon class="h-bdg-p" points="-10,-4 -8,-4 4,-4 10,0 4,4 -8,4 -10,4" fill="#eee" fill-opacity="0"/></g></g><rect x="0" y="0" width="${PW}" height="${PH}" rx="4" fill="transparent" class="char-head-click" data-slot="${el.slot}" data-char-id="${el.charId}"/></g>`;
         svg += vertText(ex + RP + 19, ry + RP + 2, el.name, theme.titleColor);
         if (showTotalPots)
           svg += `<text x="${ex + RP - 1}" y="${ry + RH - 8}" font-size="16" font-family="'DejaVu Sans Mono', monospace" font-weight="bold" fill="${theme.titleColor}">${el.potSum || 0}</text>`;
