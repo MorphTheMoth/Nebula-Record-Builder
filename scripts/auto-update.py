@@ -318,6 +318,9 @@ def main():
             print('[auto-update] refreshing note icons...')
             subprocess.check_call(
                 [sys.executable, os.path.join(SCRIPT_DIR, 'fetch-notes.py')])
+            print('[auto-update] refreshing monster icons...')
+            subprocess.check_call(
+                [sys.executable, os.path.join(SCRIPT_DIR, 'fetch-monsters.py')])
             heads_ok = True
             prev['ssassets'] = new_heads_sha
         except subprocess.CalledProcessError as e:
@@ -339,7 +342,7 @@ def main():
     # must never be staged. Do not force-add it (-f would defeat .gitignore, which
     # is how it kept landing in commits before).
     # Track runner + pipeline scripts
-    for name in ('auto-update.py', 'fetch-heads.py', 'fetch-notes.py', 'fetch-slim.py',
+    for name in ('auto-update.py', 'fetch-heads.py', 'fetch-notes.py', 'fetch-monsters.py', 'fetch-slim.py',
                  'build-from-ssdata.py', 'sync-vanilla.py'):
         if os.path.exists(os.path.join(SCRIPT_DIR, name)):
             git('add', '-f', os.path.join('scripts', name), check=False)
