@@ -3190,12 +3190,12 @@
     "star": 5,
     "source": [
       "Signature",
-      "Limited",
-      "Premium",
+      "Permanent",
+      "Standard",
       "Recruit",
       "Gacha",
       "Banner",
-      "p2w"
+      "f2p"
     ],
     "maxStat": {
       "ATK": 981,
@@ -3696,6 +3696,67 @@
       "Melody of Ventus": 7
     }
   },
+  "214025": {
+    "name": "Right On Your Heels",
+    "element": "Lux",
+    "star": 5,
+    "source": [
+      "Battle Pass",
+      "BP",
+      "p2w"
+    ],
+    "maxStat": {
+      "ATK": 932
+    },
+    "dupe": [
+      {
+        "ATK": 130
+      },
+      {
+        "ATK": 260
+      },
+      {
+        "ATK": 390
+      },
+      {
+        "ATK": 520
+      },
+      {
+        "ATK": 650
+      }
+    ],
+    "mainSkill": {
+      "name": "Right On Your Heels",
+      "desc": "Increases the squad's Lux DMG by <color=#ec6d21>{1}</color>.\u000bWhen any Lux Trekker deals DMG, the Lux Main Trekker gains Scorching Sun: increases Lux DMG by {2} for {3}s.\u000bAfter the battle begins, the Lux Main Trekker gains a shield equal to {4} of Base Max HP for 10s. This effect can only be triggered once every 20s.",
+      "icon": "DiscSkill_214025",
+      "p1": "10%,5%,5,8%"
+    },
+    "secondarySkill1": {
+      "name": "Clear Sky",
+      "desc": "If the Main Trekker is inflicted with Scorching Sun, increases Lux squadmates' Auto Attack DMG to elite or higher-tier targets by <color=#ec6d21>{1}</color>.",
+      "icon": "DiscSkill_4",
+      "p1": "6%",
+      "req1": {
+        "Melody of Burst": 10,
+        "Melody of Focus": 10
+      }
+    },
+    "secondarySkill2": {
+      "name": "Radiance",
+      "desc": "When a Lux Support Trekker casts a skill or Ultimate, increases the squad's Lux DMG by <color=#ec6d21>{1}</color> for {2}s, stacking up to {3} times.",
+      "icon": "DiscSkill_14",
+      "p1": "2%,10,3",
+      "req1": {
+        "Melody of Burst": 15,
+        "Melody of Skill": 15,
+        "Melody of Lux": 15
+      }
+    },
+    "support": {
+      "Melody of Luck": 8,
+      "Melody of Lux": 6
+    }
+  },
   "214026": {
     "name": "Sword Against Stream",
     "element": "Aqua",
@@ -3738,9 +3799,9 @@
     },
     "secondarySkill1": {
       "name": "Splashing Moves",
-      "desc": "After the main Aqua Trekker deals DMG {1} times in total, increases Aqua squadmates' ATK by <color=#ec6d21>{2}</color> for {3}s. This effect can only be triggered once every {4}s.",
+      "desc": "After the Main Trekker deals DMG {1} times in total, increases Aqua squadmates' ATK by <color=#ec6d21>{2}</color> for {3}s. This effect can only be triggered once every {4}s.",
       "icon": "DiscSkill_1",
-      "p1": "20,14%,10,15",
+      "p1": "20,14%,10,10",
       "req1": {
         "Melody of Pummel": 10,
         "Melody of Aqua": 10
@@ -4206,6 +4267,128 @@
     "support": {
       "Melody of Luck": 3,
       "Melody of Terra": 11
+    }
+  },
+  "214034": {
+    "name": "The Audience",
+    "element": "Umbra",
+    "star": 5,
+    "source": [
+      "Battle Pass",
+      "BP",
+      "p2w"
+    ],
+    "maxStat": {
+      "ATK": 932
+    },
+    "dupe": [
+      {
+        "ATK": 130
+      },
+      {
+        "ATK": 260
+      },
+      {
+        "ATK": 390
+      },
+      {
+        "ATK": 520
+      },
+      {
+        "ATK": 650
+      }
+    ],
+    "mainSkill": {
+      "name": "The Audience",
+      "desc": "Increases the squad's Umbra DMG by <color=#ec6d21>{1}</color>.\u000bWhen any Umbra Trekker deals DMG, the Umbra Main Trekker gains Haunting Note: increases ATK by {2} for {3}s.\u000bAfter the battle begins, the Umbra Main Trekker gains a shield equal to {4} of Base Max HP for 10s. This effect can only be triggered once every 20s.",
+      "icon": "DiscSkill_214034",
+      "p1": "10%,5%,5,8%"
+    },
+    "secondarySkill1": {
+      "name": "Haunting Melody",
+      "desc": "If the Main Trekker is inflicted with Haunting Note, increases Umbra squadmates' Ultimate DMG to elite or higher-tier targets by <color=#ec6d21>{1}</color>.",
+      "icon": "DiscSkill_1",
+      "p1": "15%",
+      "req1": {
+        "Melody of Burst": 10,
+        "Melody of Ultimate": 10
+      }
+    },
+    "secondarySkill2": {
+      "name": "Lingering Echoes",
+      "desc": "When an Umbra Support Trekker casts a skill or Ultimate, increases the squad's Umbra DMG by <color=#ec6d21>{1}</color> for {2}s, stacking up to {3} times.",
+      "icon": "DiscSkill_10",
+      "p1": "2%,10,3",
+      "req1": {
+        "Melody of Pummel": 15,
+        "Melody of Burst": 15,
+        "Melody of Umbra": 15
+      }
+    },
+    "support": {
+      "Melody of Luck": 8,
+      "Melody of Umbra": 6
+    }
+  },
+  "214035": {
+    "name": "The Maritime Hunt",
+    "element": "Aqua",
+    "star": 5,
+    "source": [
+      "Battle Pass",
+      "BP",
+      "p2w"
+    ],
+    "maxStat": {
+      "ATK": 932
+    },
+    "dupe": [
+      {
+        "ATK": 130
+      },
+      {
+        "ATK": 260
+      },
+      {
+        "ATK": 390
+      },
+      {
+        "ATK": 520
+      },
+      {
+        "ATK": 650
+      }
+    ],
+    "mainSkill": {
+      "name": "The Maritime Hunt",
+      "desc": "Increases the squad's Aqua DMG by <color=#ec6d21>{1}</color>.\u000bWhen any Aqua Trekker deals DMG, there is a {2} chance to inflict Fishing Season on the target: increases Aqua DMG Taken by {3} for {4}s.\u000bAfter the battle begins, the Aqua Main Trekker gains a shield equal to {5} of Base Max HP for 10s. This effect can only be triggered once every 20s.",
+      "icon": "DiscSkill_214035",
+      "p1": "10%,35%,10%,5,8%"
+    },
+    "secondarySkill1": {
+      "name": "Behemoth's Breach",
+      "desc": "Increases Aqua Trekkers' Skill DMG dealt to targets inflicted with Fishing Season by <color=#ec6d21>{1}</color>.",
+      "icon": "DiscSkill_1",
+      "p1": "6%",
+      "req1": {
+        "Melody of Pummel": 10,
+        "Melody of Skill": 10
+      }
+    },
+    "secondarySkill2": {
+      "name": "Wave Chasing",
+      "desc": "When an Aqua Support Trekker casts a skill or Ultimate, increases the squad's Aqua DMG by <color=#ec6d21>{1}</color> for {2}s, stacking up to {3} times.",
+      "icon": "DiscSkill_12",
+      "p1": "2%,10,3",
+      "req1": {
+        "Melody of Pummel": 15,
+        "Melody of Burst": 15,
+        "Melody of Aqua": 15
+      }
+    },
+    "support": {
+      "Melody of Luck": 8,
+      "Melody of Aqua": 6
     }
   },
   "214036": {
@@ -5929,6 +6112,189 @@
       "Melody of Aqua": 7
     }
   },
+  "214063": {
+    "name": "Exit to Summer",
+    "element": "Ventus",
+    "star": 5,
+    "source": [
+      "Battle Pass",
+      "BP",
+      "p2w"
+    ],
+    "maxStat": {
+      "ATK": 932
+    },
+    "dupe": [
+      {
+        "ATK": 130
+      },
+      {
+        "ATK": 260
+      },
+      {
+        "ATK": 390
+      },
+      {
+        "ATK": 520
+      },
+      {
+        "ATK": 650
+      }
+    ],
+    "mainSkill": {
+      "name": "Exit to Summer",
+      "desc": "Increases the squad's Ventus DMG by <color=#ec6d21>{1}</color>.\u000bWhen any Ventus Trekker deals DMG, the Ventus Main Trekker gains Zephyr: increases ATK by {2} for {3}s.\u000bAfter the battle begins, the Ventus Main Trekker gains a shield equal to {4} of Base Max HP for 10s. This effect can only be triggered once every 20s.",
+      "icon": "DiscSkill_214063",
+      "p1": "10%,5%,5,8%"
+    },
+    "secondarySkill1": {
+      "name": "Zephyr's Passage",
+      "desc": "If the Main Trekker has Zephyr, increases Ventus squadmates' Skill DMG dealt to elite or higher-tier targets by <color=#ec6d21>{1}</color>.",
+      "icon": "DiscSkill_9",
+      "p1": "6%",
+      "req1": {
+        "Melody of Burst": 10,
+        "Melody of Skill": 10
+      }
+    },
+    "secondarySkill2": {
+      "name": "Zephyr's Dance",
+      "desc": "When a Ventus Support Trekker casts a skill or Ultimate, increases the squad's Ventus DMG by <color=#ec6d21>{1}</color> for {2}s, stacking up to {3} times.",
+      "icon": "DiscSkill_4",
+      "p1": "2%,10,3",
+      "req1": {
+        "Melody of Pummel": 15,
+        "Melody of Burst": 15,
+        "Melody of Ventus": 15
+      }
+    },
+    "support": {
+      "Melody of Luck": 8,
+      "Melody of Ventus": 6
+    }
+  },
+  "214064": {
+    "name": "Apex of Darkness",
+    "element": "Ignis",
+    "star": 5,
+    "source": [
+      "Battle Pass",
+      "BP",
+      "p2w"
+    ],
+    "maxStat": {
+      "ATK": 932
+    },
+    "dupe": [
+      {
+        "ATK": 130
+      },
+      {
+        "ATK": 260
+      },
+      {
+        "ATK": 390
+      },
+      {
+        "ATK": 520
+      },
+      {
+        "ATK": 650
+      }
+    ],
+    "mainSkill": {
+      "name": "Apex of Darkness",
+      "desc": "Increases the squad's Ignis DMG by <color=#ec6d21>{1}</color>.\u000bWhen any Ignis Trekker deals DMG, there is a {2} chance to inflict Blackflame on the target: increases Ignis DMG Taken by {3} for {4}s.\u000bAfter the battle begins, the Ignis Main Trekker gains a shield equal to {5} of Base Max HP for 10s. This effect can only be triggered once every 20s.",
+      "icon": "DiscSkill_214064",
+      "p1": "10%,35%,10%,5,8%"
+    },
+    "secondarySkill1": {
+      "name": "Ebon Inferno",
+      "desc": "Increases Ignis Trekkers' Skill DMG dealt to targets inflicted with Blackflame by <color=#ec6d21>{1}</color>.",
+      "icon": "DiscSkill_1",
+      "p1": "6%",
+      "req1": {
+        "Melody of Burst": 10,
+        "Melody of Skill": 10
+      }
+    },
+    "secondarySkill2": {
+      "name": "Raging Blackflame",
+      "desc": "When an Ignis Support Trekker casts a skill or Ultimate, increases the squad's Ignis DMG by <color=#ec6d21>{1}</color> for {2}s, stacking up to {3} times.",
+      "icon": "DiscSkill_13",
+      "p1": "2%,10,3",
+      "req1": {
+        "Melody of Pummel": 15,
+        "Melody of Burst": 15,
+        "Melody of Ignis": 15
+      }
+    },
+    "support": {
+      "Melody of Luck": 8,
+      "Melody of Ignis": 6
+    }
+  },
+  "214065": {
+    "name": "Destined to Arrive",
+    "element": "Terra",
+    "star": 5,
+    "source": [
+      "Battle Pass",
+      "BP",
+      "p2w"
+    ],
+    "maxStat": {
+      "ATK": 932
+    },
+    "dupe": [
+      {
+        "ATK": 130
+      },
+      {
+        "ATK": 260
+      },
+      {
+        "ATK": 390
+      },
+      {
+        "ATK": 520
+      },
+      {
+        "ATK": 650
+      }
+    ],
+    "mainSkill": {
+      "name": "Destined to Arrive",
+      "desc": "Increases the squad's Terra DMG by <color=#ec6d21>{1}</color>.\u000bWhen any Terra Trekker deals DMG, there is a {2} chance to inflict Letter Path on the target: increases Terra DMG Taken by {3} for {4}s.\u000bAfter the battle begins, the Terra Main Trekker gains a shield equal to {5} of Base Max HP for 10s. This effect can only be triggered once every 20s.",
+      "icon": "DiscSkill_214065",
+      "p1": "10%,35%,10%,5,8%"
+    },
+    "secondarySkill1": {
+      "name": "Over Mountains and Seas",
+      "desc": "Increases Terra Trekkers' Auto Attack DMG dealt to targets inflicted with Letter Path by <color=#ec6d21>{1}</color>.",
+      "icon": "DiscSkill_4",
+      "p1": "6%",
+      "req1": {
+        "Melody of Burst": 10,
+        "Melody of Focus": 10
+      }
+    },
+    "secondarySkill2": {
+      "name": "Courier's Circuit",
+      "desc": "When a Terra Support Trekker casts a skill or Ultimate, increases the squad's Terra DMG by <color=#ec6d21>{1}</color> for {2}s, stacking up to {3} times.",
+      "icon": "DiscSkill_11",
+      "p1": "2%,10,3",
+      "req1": {
+        "Melody of Pummel": 15,
+        "Melody of Burst": 15,
+        "Melody of Terra": 15
+      }
+    },
+    "support": {
+      "Melody of Luck": 8,
+      "Melody of Terra": 6
+    }
+  },
   "214066": {
     "name": "My Guiding Star",
     "element": "Lux",
@@ -6252,7 +6618,7 @@
     }
   },
   "214071": {
-    "name": "Welcome Back",
+    "name": "Welcome Home",
     "element": "Ignis",
     "star": 5,
     "source": [
@@ -6311,6 +6677,134 @@
     "support": {
       "Melody of Burst": 7,
       "Melody of Ignis": 7
+    }
+  },
+  "214072": {
+    "name": "Starlight in My Palm",
+    "element": "Ventus",
+    "star": 5,
+    "source": [
+      "Signature",
+      "Exclusive",
+      "Premium",
+      "Recruit",
+      "Gacha",
+      "Banner",
+      "p2w"
+    ],
+    "maxStat": {
+      "ATK": 981,
+      "Ventus DMG": "15%"
+    },
+    "dupe": [
+      {
+        "ATK": 130
+      },
+      {
+        "ATK": 260
+      },
+      {
+        "ATK": 390
+      },
+      {
+        "ATK": 520
+      },
+      {
+        "ATK": 650
+      }
+    ],
+    "mainSkill": {
+      "name": "Starlight in My Palm",
+      "desc": "When the Ventus Main Trekker deals Skill or Ultimate DMG, inflicts 1 stack of Starfall on the target for {1}s. Stacks up to 20 times.\u000bWhen the target has 10 or more stacks of Starfall, increases Ventus Skill and Ultimate DMG taken by the target by <color=#ec6d21>{2}</color>.\u000bWhen the target has 20 stacks of Starfall, increases the squad's Ventus Skill Crit DMG dealt to targets with Starfall by <color=#ec6d21>{3}</color>.\u000bWhen the Main Trekker triggers the ##Ventus Mark#1017# to generate Blossom, increases own Skill and Ultimate Crit Rate by <color=#ec6d21>{4}</color> for {5}s.",
+      "icon": "DiscSkill_214072",
+      "p1": "6,15%,20%,15%,8"
+    },
+    "secondarySkill1": {
+      "name": "Starcatcher",
+      "desc": "Increases the squad's Ventus DMG by <color=#ec6d21>{1}</color>.\u000bAfter the Ventus Main Trekker casts a skill, gains Scattered Stars: increases Ultimate Crit DMG by <color=#ec6d21>{2}</color> for {3}s.",
+      "icon": "DiscSkill_9",
+      "p1": "5%,20%,30",
+      "req1": {
+        "Melody of Burst": 10,
+        "Melody of Ventus": 10
+      }
+    },
+    "secondarySkill2": {
+      "name": "Starwind Rising",
+      "desc": "When the Main Trekker gains Scattered Stars, increases the ATK of Ventus squadmates by <color=#ec6d21>{1}</color> for {2}s.\u000bScattered Stars gains an additional effect: increases own Skill and Ultimate DMG by <color=#ec6d21>{3}</color>.",
+      "icon": "DiscSkill_4",
+      "p1": "10%,15,10%",
+      "req1": {
+        "Melody of Luck": 15,
+        "Melody of Burst": 15,
+        "Melody of Ventus": 15
+      }
+    },
+    "support": {
+      "Melody of Pummel": 10,
+      "Melody of Luck": 4
+    }
+  },
+  "214073": {
+    "name": "Curtain Call",
+    "element": "Ventus",
+    "star": 5,
+    "source": [
+      "Event",
+      "Shop",
+      "f2p"
+    ],
+    "maxStat": {
+      "ATK": 883,
+      "Ventus DMG": "12%"
+    },
+    "dupe": [
+      {
+        "ATK": 130
+      },
+      {
+        "ATK": 260
+      },
+      {
+        "ATK": 390
+      },
+      {
+        "ATK": 520
+      },
+      {
+        "ATK": 650
+      }
+    ],
+    "mainSkill": {
+      "name": "Curtain Call",
+      "desc": "When the Ventus Main Trekker deals Skill or Ultimate DMG, they gain 1 stack of Afterglow: increases Ventus DMG by <color=#ec6d21>{1}</color> for {2}s, stacking up to {3} times.\u000bWhen Afterglow is at max stacks, increases the squad's Ventus Skill DMG by <color=#ec6d21>{4}</color>.",
+      "icon": "DiscSkill_214073",
+      "p1": "1%,10,10,2.5%"
+    },
+    "secondarySkill1": {
+      "name": "Winter's Theater",
+      "desc": "Increases the ATK of Ventus squadmates by <color=#ec6d21>{1}</color>.\u000bAfterglow gains an additional effect: Each stack increases own Auto Attack DMG and Skill DMG by <color=#ec6d21>{2}</color>.",
+      "icon": "DiscSkill_4",
+      "p1": "1.6%,0.4%",
+      "req1": {
+        "Melody of Pummel": 10,
+        "Melody of Skill": 10
+      }
+    },
+    "secondarySkill2": {
+      "name": "A Night to Remember",
+      "desc": "When Afterglow is at max stacks, increases Ventus Vanguard Trekkers' Ultimate DMG dealt by <color=#ec6d21>{1}</color>.",
+      "icon": "DiscSkill_1",
+      "p1": "12%",
+      "req1": {
+        "Melody of Pummel": 15,
+        "Melody of Ultimate": 15,
+        "Melody of Ventus": 15
+      }
+    },
+    "support": {
+      "Melody of Burst": 10,
+      "Melody of Ventus": 4
     }
   }
 }
